@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeMaster | Professional Typing Assessment</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>TypeMaster</h1>
+        <p class="subtitle">Professional Typing Speed Assessment</p>
+        
+        <div class="stats-bar">
+            <div class="stat-item">
+                <span id="wpm-value" class="stat-value">0</span>
+                <span class="stat-label">Words Per Minute</span>
+            </div>
+            <div class="stat-item">
+                <span id="accuracy-value" class="stat-value">100%</span>
+                <span class="stat-label">Accuracy</span>
+            </div>
+            <div class="stat-item">
+                <span id="timer-value" class="stat-value">60</span>
+                <span class="stat-label">Seconds</span>
+            </div>
+            <div class="best-score">
+                Best Score: <span id="best-wpm">0</span> WPM
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="controls">
+            <div class="duration-selector">
+                <button class="duration-btn active" data-duration="15">15s</button>
+                <button class="duration-btn" data-duration="30">30s</button>
+                <button class="duration-btn" data-duration="60">60s</button>
+                <button class="duration-btn" data-duration="120">120s</button>
+            </div>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                <i>🌙</i>
+            </button>
+        </div>
+
+        <div class="test-area">
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <div class="prompt-text" id="prompt-text">
+                <!-- Prompt text will be inserted here by JavaScript -->
+            </div>
+            <div class="typing-area">
+                <textarea 
+                    id="user-input" 
+                    placeholder="Begin typing here to start the assessment..."
+                    autofocus
+                    aria-label="Typing test input area"
+                ></textarea>
+            </div>
+        </div>
+
+        <div class="results-screen" id="results-screen">
+            <h2 class="results-title">Assessment Complete</h2>
+            <div class="results-stats">
+                <div class="result-item">
+                    <div class="result-value wpm-value" id="final-wpm">0</div>
+                    <div class="result-label">Words Per Minute</div>
+                </div>
+                <div class="result-item">
+                    <div class="result-value accuracy-value" id="final-accuracy">100%</div>
+                    <div class="result-label">Accuracy</div>
+                </div>
+                <div class="result-item">
+                    <div class="result-value time-value" id="final-time">60s</div>
+                    <div class="result-label">Duration</div>
+                </div>
+                <div class="result-item">
+                    <div class="result-value chars-value" id="final-chars">0</div>
+                    <div class="result-label">Characters Typed</div>
+                </div>
+            </div>
+            <button class="restart-btn" id="restart-btn">Start New Assessment</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>TypeMaster Professional Typing Assessment &copy; 2025</p>
+    </footer>
+
+    <script src = script.js>
+       
+    </script>
+</body>
+</html>
